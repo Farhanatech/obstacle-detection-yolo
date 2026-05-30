@@ -14,15 +14,12 @@ in real-time with confidence scores.
 4. Press 'q' to quit
 
 ## Applications
-. Self-driving cars
-. Traffic monitoring  
-. Rover navigation (Mars/space robotics)
-. Obstacle detection systems
+- Self-driving cars
+- Traffic monitoring  
+- Rover navigation (Mars/space robotics)
+- Obstacle detection systems
 
 ## What I learned
-. Pre-trained models like YOLO save massive training time
-. Confidence scores tell how certain the model is
-. Same core technology powers NASA rover navigation systems
-## Built by
-[Tumhara naam] — CS Graduate, Pakistan
-Interested in space robotics and intelligent systems
+- Pre-trained models like YOLO save massive training time
+- Confidence scores tell how certain the model is
+- Same core technology powers NASA rover navigation systems
